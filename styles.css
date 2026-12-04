@@ -2123,11 +2123,15 @@ footer {
     max-width: 100%;
     height: auto;
 } 
-/* Links that should look like plain text (no color, underline or hover effect) */
-a.plain-link,
-a.plain-link:hover,
-a.plain-link:focus {
+/* Links that look like plain text, turning blue on hover (no underline) */
+a.plain-link {
     color: inherit !important;
     text-decoration: none !important;
-    transform: none !important;
+    transition: color 0.3s ease;
+}
+
+a.plain-link:hover,
+a.plain-link:focus {
+    color: #3498db !important;
+    text-decoration: none !important;
 }
