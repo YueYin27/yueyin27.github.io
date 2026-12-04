@@ -1749,7 +1749,6 @@ footer {
 /* ANU Links - Keep original text color */
 .company a,
 .award-organization a,
-.award-content h3 a,
 .about-content a {
     color: inherit !important;
     text-decoration: none;
@@ -1758,7 +1757,6 @@ footer {
 
 .company a:hover,
 .award-organization a:hover,
-.award-content h3 a:hover,
 .about-content a:hover {
     color: #3498db !important;
     text-decoration: none;
@@ -2125,3 +2123,11 @@ footer {
     max-width: 100%;
     height: auto;
 } 
+/* Links that should look like plain text (no color, underline or hover effect) */
+a.plain-link,
+a.plain-link:hover,
+a.plain-link:focus {
+    color: inherit !important;
+    text-decoration: none !important;
+    transform: none !important;
+}
